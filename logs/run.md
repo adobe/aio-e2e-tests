@@ -1928,3 +1928,4 @@
 - Wed Dec  2 00:48:18 UTC 2026 Node 22.x failure
 - Wed Dec  2 00:52:39 UTC 2026 Node 24.x failure
 - Thu Dec  3 00:46:14 UTC 2026 Node 20.x failure
+- Thu Dec  3 00:50:56 UTC 2026 Node 22.x failure
