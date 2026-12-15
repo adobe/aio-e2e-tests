@@ -1964,3 +1964,4 @@
 - Mon Dec 14 00:45:50 UTC 2026 Node 22.x failure
 - Mon Dec 14 00:50:38 UTC 2026 Node 24.x failure
 - Tue Dec 15 00:40:13 UTC 2026 Node 20.x failure
+- Tue Dec 15 00:44:31 UTC 2026 Node 22.x failure
