@@ -1969,3 +1969,4 @@
 - Wed Dec 16 00:34:51 UTC 2026 Node 20.x failure
 - Wed Dec 16 00:39:12 UTC 2026 Node 22.x failure
 - Wed Dec 16 00:43:40 UTC 2026 Node 24.x failure
+- Thu Dec 17 00:30:10 UTC 2026 Node 20.x failure
