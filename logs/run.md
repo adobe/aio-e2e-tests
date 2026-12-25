@@ -1994,3 +1994,4 @@
 - Thu Dec 24 00:36:14 UTC 2026 Node 22.x failure
 - Thu Dec 24 00:40:38 UTC 2026 Node 24.x failure
 - Fri Dec 25 00:31:07 UTC 2026 Node 20.x failure
+- Fri Dec 25 00:35:32 UTC 2026 Node 22.x failure
