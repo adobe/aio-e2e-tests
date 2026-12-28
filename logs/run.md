@@ -2003,3 +2003,4 @@
 - Sun Dec 27 00:38:50 UTC 2026 Node 22.x failure
 - Sun Dec 27 00:43:37 UTC 2026 Node 24.x failure
 - Mon Dec 28 00:34:26 UTC 2026 Node 20.x failure
+- Mon Dec 28 00:39:07 UTC 2026 Node 22.x failure
